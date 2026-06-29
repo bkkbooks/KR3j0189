@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR3j0189/WYG/v1/juan/132
+seq: 132
+front:
+  text: 欽定四庫全書
+  hash: sha256:64d9ff2e7643d8cd3464e7f4c9e75c7d6d85eb6ee80c540d6dcbeeab187b9ddc
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR3j0189_WYG_132-1a, image: WYG0886/WYG0886-0103a.png}
+body:
+  text: 古今説海卷一百三十二明陸楫編説纂十六雜纂四青樓集元黄某按此集所載事亦䙝狎不典謹刪去祇存其目以符原書卷次古今説海卷一百三十二
+  hash: sha256:d219bf094f9ec8fbad44caec100fb8a48e10920356e37b8d1459d334616cbdee
+metadata:
+  title: 古今說海
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-08-24 23:27:13.001643'
+  juan_title: 卷一百三十二
+  source:
+    repository: kanripo
+    path: KR3j0189/KR3j0189_132.txt
+hash: sha256:d35e8d5f8bed4444f06981cb5318a625ff1ede3be97876f49e7f45c1e95454ed

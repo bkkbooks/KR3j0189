@@ -6,8 +6,8 @@ front:
   markers:
   - {type: page-break, offset: 0, content: '', id: KR3j0189_WYG_131-1a, image: WYG0886/WYG0886-0102c.png}
 body:
-  text: 古今說海卷一百三十一明陸楫編說纂十五雜纂三北里志唐孫棨按此志所載事辭猥䙝謹刪去祇存其目以符原書卷次古今說海卷一百三十一
-  hash: sha256:7028a3089ca670122b809ec1ac5b20d02e58f4aa3334a0997584b665e62f5e0a
+  text: 古今説海卷一百三十一明陸楫編説纂十五雜纂三北里志唐孫棨按此志所載事辭猥䙝謹刪去祇存其目以符原書卷次古今説海卷一百三十一
+  hash: sha256:0b744479deff2b21ce7d41ef7d9321f3b826d50ed6efa6ac8cdc65167206fa28
 metadata:
   title: 古今說海
   edition:
@@ -18,4 +18,4 @@ metadata:
   source:
     repository: kanripo
     path: KR3j0189/KR3j0189_131.txt
-hash: sha256:3625fc64be3779b07b9ddf209246903cbb4d2043aa74ce1df0f13541d9c0131f
+hash: sha256:f15543b9955eafcaa7d19e6eef57e2ec6c8aae63a501e769c6a30e54b30e6a59

@@ -6,8 +6,8 @@ front:
   markers:
   - {type: page-break, offset: 0, content: '', id: KR3j0189_WYG_132-1a, image: WYG0886/WYG0886-0103a.png}
 body:
-  text: 古今説海卷一百三十二明陸楫編説纂十六雜纂四青樓集元黄某按此集所載事亦䙝狎不典謹刪去祇存其目以符原書卷次古今説海卷一百三十二
-  hash: sha256:d219bf094f9ec8fbad44caec100fb8a48e10920356e37b8d1459d334616cbdee
+  text: 古今説海卷一百三十二明陸楫編説纂十六雜纂四青樓集元黃某按此集所載事亦褻狎不典謹刪去祇存其目以符原書卷次古今説海卷一百三十二
+  hash: sha256:b3c0c7c88d8b87662446d21e9d0cc840bdee9b7e58c6261f468c2e05554ba67c
 metadata:
   title: 古今說海
   edition:
@@ -18,4 +18,4 @@ metadata:
   source:
     repository: kanripo
     path: KR3j0189/KR3j0189_132.txt
-hash: sha256:d6c1fd3de64c73dd924204422e79cd8372e67793120dd5972473175902080bf2
+hash: sha256:d26f6815311ed269bc35e14798268f1679eed8f931c24943cd34e5b20a47f36f
